@@ -1,0 +1,13 @@
+# Core Mathematical Math Engine
+numpy>=1.24.0
+
+# Preprocessing & Data Utilities
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+# Model Serialization & Exporting
+joblib>=1.3.0
+
+# Diagnostic Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
